@@ -94,9 +94,9 @@ A college group project focused on applying machine learning techniques to netwo
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kanamarlapudipk&show_icons=true&theme=dark&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Kanamarlapudipk&show_icons=true&theme=dark&hide_border=true&include_all_commits=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kanamarlapudipk&layout=compact&theme=dark&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=Kanamarlapudipk&layout=compact&langs_count=8&theme=dark&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Kanamarlapudipk&theme=dark&hide_border=true)
 
@@ -104,9 +104,9 @@ A college group project focused on applying machine learning techniques to netwo
 
 ## 🏆 GitHub Achievements
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Kanamarlapudipk&theme=darkhub&no-frame=true&no-bg=true&margin-w=5)
+Check out my achievements directly on GitHub:
 
----
+[![GitHub Profile](https://img.shields.io/badge/GitHub-View%20Achievements-181717?style=for-the-badge&logo=github)](https://github.com/Kanamarlapudipk?tab=achievements)
 
 ## 🤝 Let's Collaborate!
 
