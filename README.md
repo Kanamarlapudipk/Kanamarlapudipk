@@ -1,24 +1,117 @@
-# 💫 About Me:
-🔭 I'm currently working on **Vaani-AI**, an AI-powered voice assistant.<br><br>👯 I'm looking to collaborate on **Full Stack Development and Generative AI projects**.<br><br>🤝 I'm interested in building scalable web applications and AI-powered solutions.<br><br>🌱 I'm currently learning **Generative AI, LLMs, and advanced AI integrations**.<br><br>💬 Ask me about **MERN Stack, Python, FastAPI, React, and Generative AI**.<br><br>⚡ I enjoy turning ideas into real-world applications through code.
+# 👋 Hi, I'm Pavan Kalyan
 
+### Full Stack Developer | Generative AI Enthusiast
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pavan-kalyan-kana) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pavankalyan.kana@gmail.com) 
+I'm a Full Stack Developer passionate about building scalable web applications and AI-powered solutions. I enjoy combining modern web technologies with Generative AI to solve real-world problems.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Kanamarlapudipk&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Kanamarlapudipk&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Kanamarlapudipk&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Kanamarlapudipk&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Kanamarlapudipk&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- 🔭 Currently working on **Vaani-AI**, an AI-powered voice assistant.
+- 👯 Looking to collaborate on **Full Stack Development and Generative AI projects**.
+- 🌱 Exploring **LLMs, Generative AI and AI integrations**.
+- 💬 Ask me about **React, Python, FastAPI, MERN Stack and Generative AI**.
+- ⚡ I enjoy turning ideas into practical applications through code.
 
 ---
-[![](https://komarev.com/ghpvc/?username=Kanamarlapudipk&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pavan-kalyan-kana/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel)](https://pavankalyankana.vercel.app/)
+[![Gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pavankalyan.kana@gmail.com)
+
+---
+
+## 💻 Tech Stack
+
+### Programming Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### Backend Development
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### Generative AI & Voice Technologies
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![Whisper](https://img.shields.io/badge/Whisper_Speech--to--Text-74AA9C?style=for-the-badge)
+![TTS](https://img.shields.io/badge/Text--to--Speech-0A7EA4?style=for-the-badge)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Vaani-AI – AI-Powered Voice Assistant
+
+An AI-powered voice assistant designed to process voice input and generate intelligent spoken responses.
+
+**Key technologies:**
+- Python and FastAPI
+- Groq API and Gemini API
+- LangChain and LLMs
+- Whisper Speech-to-Text
+- Text-to-Speech
+
+### 2. Jobby-App – Job Search Application
+
+A full-stack job search application built as a web development project.
+
+**Key technologies:**
+- MongoDB
+- Express.js
+- React
+- Node.js
+
+[View Jobby-App Repository](https://github.com/Kanamarlapudipk/Jobby-App)
+
+### 3. ML Intrusion Detection
+
+A college group project focused on applying machine learning techniques to network intrusion detection.
+
+**Focus areas:**
+- Machine Learning
+- Network Intrusion Detection
+- Data Analysis and Classification
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kanamarlapudipk&show_icons=true&theme=dark&hide_border=true&include_all_commits=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kanamarlapudipk&layout=compact&theme=dark&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Kanamarlapudipk&theme=dark&hide_border=true)
+
+---
+
+## 🏆 GitHub Achievements
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Kanamarlapudipk&theme=darkhub&no-frame=true&no-bg=true&margin-w=5)
+
+---
+
+## 🤝 Let's Collaborate!
+
+I'm interested in collaborating on Full Stack Development, Generative AI and innovative software projects.
+
+Feel free to connect with me!
+
+**Thanks for visiting my profile!** ⭐
